@@ -39,7 +39,23 @@
 
 ## 安装
 
-当前是本地插件包（`@local/dsh-usage-calendar`，尚未发布到 npm），已在 **DeepSeek Harness Desktop 0.4.0-rc.1** 上验证（插件版本 0.3.1）。
+已在 **DeepSeek Harness Desktop 0.4.0-rc.1** 上验证（插件版本 0.3.1）。
+
+### 从 GitHub Release 安装（推荐）
+
+在 DSH 的 **插件 → 添加插件** 中粘贴发布包地址（预构建，免构建步骤）：
+
+```text
+https://github.com/xinranmn-wq/dsh-usage-calendar/releases/latest/download/dsh-usage-calendar.tgz
+```
+
+如果使用 DSH CLI：
+
+```bash
+dsh plugin --profile <profile> add https://github.com/xinranmn-wq/dsh-usage-calendar/releases/latest/download/dsh-usage-calendar.tgz
+```
+
+### 从源码安装
 
 1. 克隆本仓库（或从 GitHub 下载 ZIP）：
 
