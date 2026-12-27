@@ -1,12 +1,14 @@
 # dsh-usage-calendar
 
+<p align="center">
+  <img src="./assets/screenshot.png" alt="用量日历侧栏截图" width="520">
+</p>
+
 > 给 DeepSeek Harness 左侧栏用的轻量 Token 用量日历。
 >
 > GitHub: <https://github.com/xinranmn-wq/dsh-usage-calendar>
 
 一个纯 JavaScript、无第三方依赖的本地 DSH 插件：在可调整宽度的左侧栏底部显示 Token 热力图、峰谷时段倒计时、今日费用、DeepSeek 账户余额和所选区间的 Token 总量。数据直接来自本机 DSH 会话记录和已登录的 DeepSeek 账号。
-
-![用量日历侧栏截图](assets/screenshot.png)
 
 ## 功能
 
