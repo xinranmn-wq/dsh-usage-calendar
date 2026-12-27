@@ -1,0 +1,5 @@
+# Usage Calendar — a lightweight, always-visible sidebar.footer.action UI for DeepSeek Harness.
+# It reads DSH session history directly and has no dsh-cost-meter dependency.
+- insert:
+    - id: usage-calendar
+      name: '@local/dsh-usage-calendar'

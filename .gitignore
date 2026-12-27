@@ -1,0 +1,4 @@
+node_modules/
+last-snapshot*.json
+.DS_Store
+Thumbs.db

@@ -1,0 +1,43 @@
+{
+  "name": "@local/dsh-usage-calendar",
+  "version": "0.3.1",
+  "private": true,
+  "type": "module",
+  "description": "A lightweight DeepSeek Harness sidebar usage calendar: 7–90 day heatmap, peak/off-peak countdown, today's estimated cost, wallet balance, and selectable token totals.",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "usage-core.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "assets/screenshot.png"
+  ],
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xinranmn-wq/dsh-usage-calendar.git"
+  },
+  "homepage": "https://github.com/xinranmn-wq/dsh-usage-calendar#readme",
+  "bugs": {
+    "url": "https://github.com/xinranmn-wq/dsh-usage-calendar/issues"
+  }
+}
